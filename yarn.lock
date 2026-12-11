@@ -1730,7 +1730,7 @@ __metadata:
     discord-api-types: "npm:^0.37.70"
     eslint: "npm:8.53.0"
     eslint-config-next: "npm:14.1.0"
-    lucide-react: "npm:^0.330.0"
+    lucide-react: "npm:^1.0.0"
     next: "npm:14.1.0"
     next-themes: "npm:^0.2.1"
     postcss: "npm:^8.4.31"
@@ -3500,12 +3500,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^0.330.0":
-  version: 0.330.0
-  resolution: "lucide-react@npm:0.330.0"
+"lucide-react@npm:^1.0.0":
+  version: 1.90.0
+  resolution: "lucide-react@npm:1.90.0"
   peerDependencies:
-    react: ^16.5.1 || ^17.0.0 || ^18.0.0
-  checksum: 10/d14704db7fe7e9dcab40b16b5b68bc977d2f089d745642e759d4fc4f688715cb9200d7b0c1312548e5a29f604b685abf71289141d100116e21198b02cc65bcb7
+    "@types/react": "*"
+    react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10/39072c4f67c9c13adf584abca228607990095f2cd96829cb28e4ad41deda06f76922460c52df1058ad0ded6b204ea9c71b927f021b5268fd6f3d5551dbc8cb61
   languageName: node
   linkType: hard
 
